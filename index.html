@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhinav Gupta — Software &amp; AI Systems Engineer</title>
+  <meta name="description" content="Portfolio of Abhinav Gupta, a computer science student in Bangalore building data-driven systems, retrieval-augmented AI, and real-time streaming pipelines." />
+  <meta name="theme-color" content="#05060c" />
+  <meta property="og:title" content="Abhinav Gupta — Software &amp; AI Systems Engineer" />
+  <meta property="og:description" content="Building data-driven systems, RAG applications, and real-time streaming pipelines." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='27' font-weight='700' text-anchor='middle' fill='%23060810'%3EAG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient background -->
+  <div class="bg" aria-hidden="true">
+    <div class="aurora aurora--violet"></div>
+    <div class="aurora aurora--cyan"></div>
+    <div class="aurora aurora--rose"></div>
+    <div class="grid-overlay"></div>
+    <div class="noise"></div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- Icon sprite -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v2.5M15 2v2.5M9 19.5V22M15 19.5V22M2 9h2.5M2 15h2.5M19.5 9H22M19.5 15H22"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.9 7 22l5-3 5 3-1.2-8.1"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 6-10 6L2 8l10-6z"/><path d="m2 14 10 6 10-6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.5"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8z"/><path d="M6 10.5V16c0 1.66 2.69 3 6 3s6-1.34 6-3v-5.5M22 8v6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22V4.5z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11.5 2 2 4-4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-3.8-3.8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l2.5-7 5 14 2.5-7h4"/></symbol>
+  </svg>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav glass" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Abhinav Gupta — back to top">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">abhinav<span class="brand-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn--ghost nav-cta" href="#contact">
+          Let's talk
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu glass" id="mobileMenu">
+        <ul>
+          <li><a href="#about"><span>01</span> About</a></li>
+          <li><a href="#skills"><span>02</span> Skills</a></li>
+          <li><a href="#projects"><span>03</span> Projects</a></li>
+          <li><a href="#leadership"><span>04</span> Leadership</a></li>
+          <li><a href="#certifications"><span>05</span> Certifications</a></li>
+          <li><a href="#contact"><span>06</span> Contact</a></li>
+        </ul>
+        <div class="mobile-menu__foot">
+          <a href="mailto:abhinavggjupasia@gmail.com" aria-label="Email Abhinav">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+          </a>
+          <a href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/abhinav-gupta99109" target="_blank" rel="noreferrer" aria-label="LinkedIn profile">
+            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="availability reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open to software &amp; systems roles
+            <span class="availability-sep" aria-hidden="true"></span>
+            <span class="availability-loc">Bangalore, IN</span>
+          </p>
+
+          <h1 class="hero-title reveal" style="--delay:.06s">
+            <span class="hero-line">Abhinav</span>
+            <span class="hero-line"><span class="serif grad">Gupta</span></span>
+          </h1>
+
+          <p class="hero-tagline reveal" style="--delay:.12s">
+            Software engineer crafting <strong>data-driven systems</strong> —
+            real-time pipelines, applied ML, and <strong>retrieval-augmented AI</strong>.
+          </p>
+
+          <p class="hero-lead reveal" style="--delay:.18s">
+            CSE undergrad at Nitte Meenakshi Institute of Technology. I like turning
+            messy data into useful systems — phishing detection, timestamped RAG search,
+            and live sentiment pipelines.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay:.24s">
+            <a class="btn btn--primary" href="#projects">
+              Explore projects
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="abhinav_resume.pdf" download>
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              Download résumé
+            </a>
+          </div>
+
+          <ul class="hero-socials reveal" style="--delay:.3s" aria-label="Social links">
+            <li>
+              <a href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/abhinav-gupta99109" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:abhinavggjupasia@gmail.com" aria-label="Email">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+917460855285" aria-label="Phone">
+                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay:.2s">
+          <div class="hero-scene">
+            <div class="halo" aria-hidden="true"></div>
+            <div class="orbit" aria-hidden="true"></div>
+
+            <div class="terminal" id="tiltCard">
+              <div class="terminal-bar" aria-hidden="true">
+                <span class="term-dot"></span>
+                <span class="term-dot"></span>
+                <span class="term-dot"></span>
+                <span class="term-file">abhinav.profile.ts</span>
+                <span class="term-badge">TS</span>
+              </div>
+              <pre class="code" aria-label="A TypeScript object describing Abhinav's stack"><code><span class="tok-key">const</span> <span class="tok-var">engineer</span> = {
+  name: <span class="tok-str">"Abhinav Gupta"</span>,
+  role: <span class="tok-str">"Software &amp; AI Systems"</span>,
+  base: <span class="tok-str">"Bangalore, India"</span>,
+  stack: [<span class="tok-str">"Python"</span>, <span class="tok-str">"Scala"</span>, <span class="tok-str">"Kafka"</span>],
+  focus: <span class="tok-str">"RAG &amp; real-time ML"</span>,
+  openToWork: <span class="tok-bool">true</span>,
+};</code></pre>
+              <div class="terminal-foot">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>available for opportunities</span>
+                <span class="term-path">~/abhinav</span>
+              </div>
+            </div>
+
+            <div class="float-chip chip-1 glass" aria-hidden="true">
+              <svg class="icon"><use href="#i-database"/></svg>
+              Qdrant · RAG
+            </div>
+            <div class="float-chip chip-2 glass" aria-hidden="true">
+              <svg class="icon"><use href="#i-layers"/></svg>
+              Kafka · Spark
+            </div>
+            <div class="float-chip chip-3 glass" aria-hidden="true">
+              <svg class="icon"><use href="#i-sparkles"/></svg>
+              PyTorch · ML
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech marquee -->
+      <div class="marquee reveal" aria-label="Technologies I work with">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="marquee-item">Python</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Java</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Scala</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">C / C++</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">DSA</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">RAG</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Qdrant</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Embeddings</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Groq</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Apache Spark</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Kafka</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">PyTorch</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">scikit-learn</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">REST APIs</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">MySQL</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">MongoDB</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">SQLite</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Pandas</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">NumPy</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span class="marquee-item">Git</span><span class="marquee-dot" aria-hidden="true"></span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span class="marquee-item">Python</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Java</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Scala</span><span class="marquee-dot"></span>
+            <span class="marquee-item">C / C++</span><span class="marquee-dot"></span>
+            <span class="marquee-item">DSA</span><span class="marquee-dot"></span>
+            <span class="marquee-item">RAG</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Qdrant</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Embeddings</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Groq</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Apache Spark</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Kafka</span><span class="marquee-dot"></span>
+            <span class="marquee-item">PyTorch</span><span class="marquee-dot"></span>
+            <span class="marquee-item">scikit-learn</span><span class="marquee-dot"></span>
+            <span class="marquee-item">REST APIs</span><span class="marquee-dot"></span>
+            <span class="marquee-item">MySQL</span><span class="marquee-dot"></span>
+            <span class="marquee-item">MongoDB</span><span class="marquee-dot"></span>
+            <span class="marquee-item">SQLite</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Pandas</span><span class="marquee-dot"></span>
+            <span class="marquee-item">NumPy</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Git</span><span class="marquee-dot"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section" aria-label="Quick highlights">
+      <div class="container">
+        <div class="stats-bar glass spotlight reveal">
+          <div class="stat">
+            <p class="stat-value"><span data-count="7.89" data-decimals="2">7.89</span><span class="stat-soft">/10</span></p>
+            <p class="stat-label">CGPA · B.E. CSE</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value"><span data-count="3">3</span><span class="stat-soft">+</span></p>
+            <p class="stat-label">Hands-on projects</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value"><span data-count="3">3</span></p>
+            <p class="stat-label">Certifications</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">2027</p>
+            <p class="stat-label">Graduating class</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">01 · About</p>
+          <h2>Curious by nature,<br /><span class="serif grad">engineer by practice.</span></h2>
+        </div>
+
+        <div class="about-grid stagger">
+          <div class="about-copy">
+            <p class="about-lead reveal">
+              I'm Abhinav — a computer science student who enjoys the space where
+              backend engineering meets <strong>applied AI</strong>: clean APIs,
+              resilient data pipelines, and retrieval systems that give grounded answers.
+            </p>
+            <p class="about-text reveal">
+              Currently pursuing my B.E. in CSE at Nitte Meenakshi Institute of Technology,
+              I've built projects across machine learning, retrieval-augmented generation,
+              and real-time streaming. I care about understanding the full picture — from
+              the data source that feeds a pipeline to the API and experience on top of it.
+            </p>
+
+            <ul class="facts reveal">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                Bangalore, India
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg>
+                B.E. CSE · 2023–2027
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>
+                Applied AI &amp; data systems
+              </li>
+            </ul>
+          </div>
+
+          <div class="education">
+            <article class="edu-card glass spotlight reveal">
+              <div class="edu-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg>
+              </div>
+              <div class="edu-body">
+                <p class="edu-type">Bachelor of Engineering</p>
+                <h3>Computer Science &amp; Engineering</h3>
+                <p class="edu-school">Nitte Meenakshi Institute of Technology</p>
+                <div class="edu-meta">
+                  <span>2023 – 2027</span>
+                  <span class="pill">CGPA 7.89 / 10</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="edu-card glass spotlight reveal">
+              <div class="edu-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>
+              </div>
+              <div class="edu-body">
+                <p class="edu-type">Higher Secondary · PCM</p>
+                <h3>Pre-University</h3>
+                <p class="edu-school">Gramarshi Academy International</p>
+                <div class="edu-meta">
+                  <span>2021 – 2022</span>
+                  <span class="pill">84.6%</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="edu-card glass spotlight reveal">
+              <div class="edu-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>
+              </div>
+              <div class="edu-body">
+                <p class="edu-type">Secondary School · Class X</p>
+                <h3>Secondary School Certificate</h3>
+                <p class="edu-school">Gramarshi Academy International</p>
+                <div class="edu-meta">
+                  <span>2019 – 2020</span>
+                  <span class="pill">83.4%</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">02 · Toolkit</p>
+          <h2>Tools I reach for when<br /><span class="serif grad">building the real thing.</span></h2>
+        </div>
+
+        <div class="skills-grid stagger">
+          <article class="skill-card glass spotlight reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+              <span class="skill-index" aria-hidden="true">01</span>
+            </div>
+            <h3>Languages &amp; Foundations</h3>
+            <p>Python and Java as daily drivers, Scala for data work, and strong CS fundamentals underneath.</p>
+            <ul class="tags">
+              <li>Python</li><li>Java</li><li>Scala</li><li>C / C++</li><li>DSA</li><li>OOP</li><li>DBMS</li><li>Operating Systems</li><li>Computer Networks</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass spotlight reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
+              <span class="skill-index" aria-hidden="true">02</span>
+            </div>
+            <h3>AI &amp; Vector Search</h3>
+            <p>Building retrieval-augmented applications — from embeddings and vector indexes to grounded LLM answers.</p>
+            <ul class="tags">
+              <li>Qdrant</li><li>Embeddings</li><li>RAG</li><li>Groq</li><li>Ollama</li><li>scikit-learn</li><li>PyTorch</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass spotlight reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+              <span class="skill-index" aria-hidden="true">03</span>
+            </div>
+            <h3>Big Data &amp; Streaming</h3>
+            <p>Real-time pipelines that move from a single machine to a distributed cluster.</p>
+            <ul class="tags">
+              <li>Apache Spark</li><li>Structured Streaming</li><li>Kafka</li><li>Pandas</li><li>NumPy</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass spotlight reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg></span>
+              <span class="skill-index" aria-hidden="true">04</span>
+            </div>
+            <h3>Data &amp; Tools</h3>
+            <p>The reliable plumbing: REST endpoints, SQL and NoSQL stores, and a clean Git workflow.</p>
+            <ul class="tags">
+              <li>REST APIs</li><li>HTTP</li><li>Flask</li><li>MySQL</li><li>MongoDB</li><li>SQLite</li><li>Git</li><li>GitHub</li><li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="exploring glass reveal">
+          <span class="exploring-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
+          <p><strong>Currently exploring</strong> distributed data systems · production RAG · real-time ML</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">03 · Selected work</p>
+          <h2>Projects built to<br /><span class="serif grad">learn by shipping.</span></h2>
+        </div>
+
+        <div class="projects-list stagger">
+          <article class="project glass spotlight reveal">
+            <div class="project-art project-art--v1" aria-hidden="true">
+              <div class="art-orbit"></div>
+              <div class="art-icon">
+                <svg class="icon"><use href="#i-shield"/></svg>
+              </div>
+              <div class="art-tags">
+                <span>ML</span><span>Flask</span><span>SQLite</span>
+              </div>
+              <span class="art-watermark">01</span>
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span class="meta-dot" aria-hidden="true"></span>Security · Machine Learning</p>
+              <h3>PhishGuard — Phishing URL Detection</h3>
+              <p class="project-desc">
+                A full-stack web app that checks a URL in real time and flags it as safe
+                or phishing using a Random Forest classifier.
+              </p>
+              <ul class="project-points">
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>12-signal URL feature extractor covering length, HTTPS, special characters, keywords, TLD and IP presence.</li>
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>REST endpoints for /predict, /history and /health, with every scan and confidence score persisted in SQLite.</li>
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Live history dashboard for reviewing past scans at a glance.</li>
+              </ul>
+              <ul class="tags">
+                <li>Python</li><li>Flask</li><li>scikit-learn</li><li>SQLite</li><li>Machine Learning</li>
+              </ul>
+              <a class="project-link" href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer">
+                View on GitHub
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project glass spotlight reveal">
+            <div class="project-art project-art--v2" aria-hidden="true">
+              <div class="art-orbit"></div>
+              <div class="art-icon">
+                <svg class="icon"><use href="#i-search"/></svg>
+              </div>
+              <div class="art-tags">
+                <span>Qdrant</span><span>RAG</span><span>Groq</span>
+              </div>
+              <span class="art-watermark">02</span>
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span class="meta-dot" aria-hidden="true"></span>Applied AI · Retrieval</p>
+              <h3>DSA Revision RAG — Timestamp Search</h3>
+              <p class="project-desc">
+                An end-to-end RAG system over a Hindi DSA YouTube playlist. Ask a revision
+                question, get the exact video moment.
+              </p>
+              <ul class="project-points">
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Automated ingestion: Hindi transcripts via yt-dlp, translated with Argos Translate into timestamp-aware, overlapping chunks.</li>
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Chunks embedded with all-MiniLM-L6-v2 (384D) and indexed in Qdrant with payload metadata for cosine top-k retrieval.</li>
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Grounded answers from Groq GPT-OSS-120B with video names, timestamps and deep links attached in code — no hallucinated citations.</li>
+              </ul>
+              <ul class="tags">
+                <li>Python</li><li>Qdrant</li><li>RAG</li><li>Groq</li><li>yt-dlp</li><li>Argos Translate</li>
+              </ul>
+              <a class="project-link" href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer">
+                View on GitHub
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project glass spotlight reveal">
+            <div class="project-art project-art--v3" aria-hidden="true">
+              <div class="art-orbit"></div>
+              <div class="art-icon">
+                <svg class="icon"><use href="#i-activity"/></svg>
+              </div>
+              <div class="art-tags">
+                <span>Kafka</span><span>Spark</span><span>Scala</span>
+              </div>
+              <span class="art-watermark">03</span>
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span class="meta-dot" aria-hidden="true"></span>Data Engineering · Streaming</p>
+              <h3>Real-Time Twitter Sentiment Analysis</h3>
+              <p class="project-desc">
+                A streaming pipeline that moves live tweets through Kafka and scores
+                sentiment with Spark Structured Streaming.
+              </p>
+              <ul class="project-points">
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Python producer publishes live tweet data to a Kafka topic; a Scala consumer processes it in micro-batches.</li>
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Custom keyword-matching UDF classifies sentiment in near real time.</li>
+                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Decoupled, fault-tolerant design that scales from a single machine to a distributed cluster without code changes.</li>
+              </ul>
+              <ul class="tags">
+                <li>Scala</li><li>Spark Streaming</li><li>Kafka</li><li>Python</li><li>Fault Tolerance</li>
+              </ul>
+              <a class="project-link" href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer">
+                View on GitHub
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership -->
+    <section class="section" id="leadership">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">04 · Beyond the code</p>
+          <h2>Leading, contributing,<br /><span class="serif grad">showing up.</span></h2>
+        </div>
+
+        <ol class="timeline stagger">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">01</div>
+            <article class="timeline-card glass">
+              <div class="timeline-top">
+                <h3>Core Member <span>· StudSAT Club</span></h3>
+                <span class="timeline-tag">Web · Tech</span>
+              </div>
+              <p>Contributed to the club's website development and supported technical initiatives across teams.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">02</div>
+            <article class="timeline-card glass">
+              <div class="timeline-top">
+                <h3>AI Team Member <span>· Solvify Club</span></h3>
+                <span class="timeline-tag">AI · ML</span>
+              </div>
+              <p>Worked on AI/ML-based problem solving and collaborative projects with the team.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">03</div>
+            <article class="timeline-card glass">
+              <div class="timeline-top">
+                <h3>Social Media Head <span>· X-Factor Club</span></h3>
+                <span class="timeline-tag">Brand · Content</span>
+              </div>
+              <p>Managed the club's digital presence and content strategy across platforms.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">05 · Credentials</p>
+          <h2>Certified,<br /><span class="serif grad">and counting.</span></h2>
+        </div>
+
+        <div class="cert-grid stagger">
+          <article class="cert-card glass spotlight reveal">
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Java Programming</h3>
+            <p>Infosys Springboard</p>
+            <span class="cert-label">Certification</span>
+          </article>
+          <article class="cert-card glass spotlight reveal">
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></div>
+            <h3>Operating Systems Fundamentals</h3>
+            <p>Cisco Networking Academy</p>
+            <span class="cert-label">Certification</span>
+          </article>
+          <article class="cert-card glass spotlight reveal">
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></div>
+            <h3>Artificial Intelligence &amp; Machine Learning</h3>
+            <p>Foundations certificate</p>
+            <span class="cert-label">Certification</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact-panel glass reveal">
+          <div class="contact-glow contact-glow--one" aria-hidden="true"></div>
+          <div class="contact-glow contact-glow--two" aria-hidden="true"></div>
+
+          <div class="contact-content">
+            <p class="kicker kicker--center">06 · Contact</p>
+            <h2>Let's build something<br /><span class="serif grad">worth shipping.</span></h2>
+            <p class="contact-text">
+              I'm looking for entry-level software or systems engineering roles where I can
+              grow fast and build things that matter. Have a role, a project, or just a good
+              idea? My inbox is open.
+            </p>
+
+            <div class="contact-actions">
+              <a class="btn btn--primary btn--lg" href="mailto:abhinavggjupasia@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                abhinavggjupasia@gmail.com
+              </a>
+            </div>
+
+            <div class="contact-socials">
+              <a class="contact-social glass" href="tel:+917460855285">
+                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                +91 74608 55285
+              </a>
+              <a class="contact-social glass" href="https://linkedin.com/in/abhinav-gupta99109" target="_blank" rel="noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                LinkedIn
+              </a>
+              <a class="contact-social glass" href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                GitHub
+              </a>
+            </div>
+
+            <p class="contact-note">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Based in Bangalore · Graduating 2027 · Open to opportunities
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand--footer" href="#home">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">abhinav<span class="brand-dot">.</span></span>
+      </a>
+      <p class="footer-note">© <span id="year">2026</span> Abhinav Gupta · Designed &amp; built with care.</p>
+      <a class="back-top" href="#home">
+        Back to top
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
