@@ -14,6 +14,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .project { position: relative }
+    .project .live-demo { position:absolute; inset:0; z-index:5; border-radius:inherit }
+    .project .live-demo:focus-visible { outline:3px solid #67e8f9; outline-offset:-5px }
+    .project .project-link { position:relative; z-index:6 }
+    .project .demo-label { margin-right:22px; color:#67e8f9; font-weight:600 }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -481,11 +488,13 @@
               <ul class="tags">
                 <li>Python</li><li>Flask</li><li>scikit-learn</li><li>SQLite</li><li>Machine Learning</li>
               </ul>
-              <a class="project-link" href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer">
+              <span class="demo-label">Live demo ↗</span>
+              <a class="project-link" href="https://github.com/nmit-1nt23cs006/ML_Based_Phishing_URL_Detector" target="_blank" rel="noreferrer">
                 View on GitHub
                 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
               </a>
             </div>
+            <a class="live-demo" href="https://ml-based-phishing-url-detector.vercel.app" aria-label="Open PhishGuard live demo"></a>
           </article>
 
           <article class="project glass spotlight reveal">
@@ -495,30 +504,27 @@
                 <svg class="icon"><use href="#i-search"/></svg>
               </div>
               <div class="art-tags">
-                <span>Qdrant</span><span>RAG</span><span>Groq</span>
+                <span>DSA</span><span>Search</span><span>RAG</span>
               </div>
               <span class="art-watermark">02</span>
             </div>
             <div class="project-body">
               <p class="project-meta"><span class="meta-dot" aria-hidden="true"></span>Applied AI · Retrieval</p>
-              <h3>DSA Revision RAG — Timestamp Search</h3>
-              <p class="project-desc">
-                An end-to-end RAG system over a Hindi DSA YouTube playlist. Ask a revision
-                question, get the exact video moment.
-              </p>
+              <h3>Loopnotes — DSA Revision RAG</h3>
+              <p class="project-desc">Search Padho with Pratyush’s DSA playlist and jump to the part of a lecture that explains a pattern.</p>
               <ul class="project-points">
-                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Automated ingestion: Hindi transcripts via yt-dlp, translated with Argos Translate into timestamp-aware, overlapping chunks.</li>
-                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Chunks embedded with all-MiniLM-L6-v2 (384D) and indexed in Qdrant with payload metadata for cosine top-k retrieval.</li>
-                <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Grounded answers from Groq GPT-OSS-120B with video names, timestamps and deep links attached in code — no hallucinated citations.</li>
+                <li><span class="check"></span>Keyword search across 126 video titles and 121 timestamped transcripts.</li>
+                <li><span class="check"></span>36 revision notes with worked examples and bookmarks saved on the device.</li>
+                <li><span class="check"></span>Optional answer generation from retrieved passages in browsers with a local language model ready.</li>
               </ul>
-              <ul class="tags">
-                <li>Python</li><li>Qdrant</li><li>RAG</li><li>Groq</li><li>yt-dlp</li><li>Argos Translate</li>
-              </ul>
-              <a class="project-link" href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer">
+              <ul class="tags"><li>JavaScript</li><li>Transcript search</li><li>On-device AI</li><li>Vercel</li></ul>
+              <span class="demo-label">Live demo ↗</span>
+              <a class="project-link" href="https://github.com/nmit-1nt23cs006/DSA-revision-RAG" target="_blank" rel="noreferrer">
                 View on GitHub
                 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
               </a>
             </div>
+            <a class="live-demo" href="https://dsa-revision-rag.vercel.app" aria-label="Open Loopnotes live demo"></a>
           </article>
 
           <article class="project glass spotlight reveal">
@@ -547,11 +553,13 @@
               <ul class="tags">
                 <li>Scala</li><li>Spark Streaming</li><li>Kafka</li><li>Python</li><li>Fault Tolerance</li>
               </ul>
-              <a class="project-link" href="https://github.com/nmit-1nt23cs006" target="_blank" rel="noreferrer">
+              <span class="demo-label">Live demo ↗</span>
+              <a class="project-link" href="https://github.com/nmit-1nt23cs006/Real-Time-Twitter-Sentiment-Analysis" target="_blank" rel="noreferrer">
                 View on GitHub
                 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
               </a>
             </div>
+            <a class="live-demo" href="https://real-time-twitter-sentiment-analysi.vercel.app" aria-label="Open Twitter sentiment pipeline live demo"></a>
           </article>
         </div>
       </div>
